@@ -85,4 +85,6 @@ Use only on networks and devices for which you have explicit authorization.
 
 **VORTEX — INTO THE WIRELESS STORM**
 
+<img src="assets/logo.png" alt="VORTEX Logo" width="400">
+
 </div>
