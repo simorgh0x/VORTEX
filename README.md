@@ -19,7 +19,7 @@
 Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/VORTEX.git
+git clone https://github.com/simorgh0x/VORTEX-WiFi.git
 ```
 
 Navigate to the project directory:
